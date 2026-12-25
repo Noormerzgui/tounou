@@ -1,0 +1,7 @@
+*.db
+secret_key.txt
+password.txt
+tracker_settings.json
+*.csv
+__pycache__/
+.env

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tounou</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=10) }}">
+</head>
+<body>
+<main style="max-width:360px;margin:auto;padding:32px 16px;text-align:center">
+<img src="{{ url_for('static', filename='tounou-tv.png') }}" alt="Tounou" width="160">
+<div class="panel" style="padding:22px">
+<p>Save this recovery code. It is shown only once, and you need it if you forget your password.</p>
+<p style="font:700 22px monospace;user-select:all">{{ code }}</p>
+<a class="empty-state-link" href="{{ url_for('dashboard') }}">I saved it</a>
+</div></main></body></html>

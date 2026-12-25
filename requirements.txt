@@ -1,0 +1,6 @@
+flask
+
+# only for main.py, the terminal version
+numpy
+pandas
+matplotlib
