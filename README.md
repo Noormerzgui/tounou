@@ -7,7 +7,9 @@ A budget and expense tracker with a Y2K Frutiger Aero look and a little mascot c
 
 * Tounou on a computer <img width="1855" height="861" alt="home2" src="https://github.com/user-attachments/assets/2756229a-30e5-4b4b-a4ea-8a8ecd7ee900" />
 
-* Tounou on a phone <img src="screenshots/phone1.jpeg" width="250"> <img src="screenshots/phone2.jpeg" width="250"> <img src="screenshots/phone3.jpeg" width="250">
+* Tounou on a phone
+
+  <img src="screenshots/phone1.jpeg" width="250"> <img src="screenshots/phone2.jpeg" width="250"> <img src="screenshots/phone3.jpeg" width="250">
 
 * Personal accounts, each with private expenses
 * Monthly budget and limits per category
